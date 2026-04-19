@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thaha Carter | Creative Disigner
+    </title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #3498db;
+            --bg: #f4f7f6;
+            --text: #333;
+        }
+        body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; background: var(--bg); color: var(--text); display: flex; }
+        
+        /* Sidebar Navigation */
+        nav { width: 250px; background: var(--primary); height: 100vh; position: fixed; color: white; padding: 20px; }
+        nav h2 { font-size: 1.2rem; border-bottom: 1px solid #555; padding-bottom: 10px; }
+        nav a { display: block; color: #adb5bd; text-decoration: none; padding: 10px 0; transition: 0.3s; }
+        nav a:hover { color: white; padding-left: 5px; }
+
+        /* Main Content */
+        main { margin-left: 290px; padding: 40px; max-width: 900px; width: 100%; }
+        section { background: white; padding: 30px; margin-bottom: 30px; border-radius: 8px; box-shadow: 0 2px 15px rgba(0,0,0,0.05); }
+        
+        h1 { color: var(--primary); font-size: 2.5rem; margin-top: 0; }
+        h2 { color: var(--accent); border-left: 5px solid var(--accent); padding-left: 15px; margin-bottom: 20px; }
+
+        /* Grids for "Huge" Data */
+        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        .full-width { grid-column: span 2; }
+        .label { font-weight: bold; color: #7f8c8d; display: block; font-size: 0.8rem; text-transform: uppercase; }
+        .value { font-size: 1.1rem; margin-bottom: 10px; display: block; }
+
+        /* Tags for Skills */
+        .tag-container { display: flex; flex-wrap: wrap; gap: 10px; }
+        .tag { background: #e1f5fe; color: #0288d1; padding: 5px 15px; border-radius: 20px; font-weight: 500; }
+
+        /* Timeline for Experience */
+        .timeline-item { border-left: 2px solid #ddd; padding-left: 20px; margin-bottom: 20px; position: relative; }
+        .timeline-item::before { content: ''; position: absolute; left: -7px; top: 5px; width: 12px; height: 12px; background: var(--accent); border-radius: 50%; }
+        
+        @media (max-width: 768px) {
+            body { flex-direction: column; }
+            nav { width: 100%; height: auto; position: relative; }
+            main { margin-left: 0; padding: 20px; }
+            .grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <h2>Quick Links</h2>
+    <a href="#personal">Personal Info</a>
+    <a href="#education">Education</a>
+    <a href="#experience">Work Experience</a>
+    <a href="#skills">Technical Skills</a>
+    <a href="#projects">Key Projects</a>
+    <a href="#declarations">Declarations</a>
+</nav>
+
+<main>
+    <header>
+        <h1>Muhammad Thaha Salim EK</h1>
+        <p style="font-size: 1.2rem; color: #666;">Senior Software Architect & Data Consultant</p>
+    </header>
+
+    <!-- PERSONAL INFORMATION -->
+    <section id="personal">
+        <h2>Personal Details</h2>
+        <div class="grid">
+            <div><span class="label">Date of Birth</span><span class="value">June 30  2010</span></div>
+            <div><span class="label">Nationality</span><span class="value">India</span></div>
+            <div><span class="label">Marital Status</span><span class="value">Single </span></div>
+            <div><span class="label">Languages</span><span class="value">English, Malayalam, Hindi</span></div>
+            <div class="full-width"><span class="label">Permanent Address</span><span class="value">Muhammadeeyem,veliyembra,mattannur,kerala</span></div>
+        </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education">
+        <h2>Education</h2>
+        <div class="timeline-item">
+            <strong>Master of Science in Computer Science</strong> | 2014 - 2016
+            <p>University of Excellence - 3.9 GPA</p>
+        </div>
+        <div class="timeline-item">
+            <strong>Bachelor of Technology</strong> | 2010 - 2014
+            <p>State Technical Institute - Honors Degree</p>
+        </div>
+    </section>
+
+    <!-- WORK EXPERIENCE -->
+    <section id="experience">
+        <h2>Professional Experience</h2>
+        <div class="timeline-item">
+            <strong>Senior Developer @ Tech Giant Co.</strong> | 2019 - Present
+            <ul>
+                <li>Led a team of 12 for the migration to cloud-native architecture.</li>
+                <li>Reduced server costs by 40% using optimized microservices.</li>
+            </ul>
+        </div>
+        <div class="timeline-item">
+            <strong>Software Engineer @ Startup Hub</strong> | 2016 - 2019
+            <ul>
+                <li>Developed a mobile-first banking application from scratch.</li>
+                <li>Grew user base from 0 to 1 Million in 18 months.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+        <h2>Skills & Expertise</h2>
+        <h3>Technical</h3>
+        <div class="tag-container">
+            <span class="tag">Python</span><span class="tag">JavaScript</span><span class="tag">React</span>
+            <span class="tag">AWS</span><span class="tag">Docker</span><span class="tag">Kubernetes</span>
+        </div>
+        <h3>Soft Skills</h3>
+        <div class="tag-container" style="margin-top: 10px;">
+            <span class="tag">Leadership</span><span class="tag">Public Speaking</span><span class="tag">Agile Scrum</span>
+        </div>
+    </section>
+
+    <!-- DECLARATION -->
+    <section id="declarations">
+        <h2>Declaration</h2>
+        <p>I hereby declare that all the information provided above is true to the best of my knowledge and belief.</p>
+        <br>
+        <p><strong>Date:</strong> April 19, 2024</p>
+        <p><strong>Place:</strong> Your City</p>
+    </section>
+</main>
+
+</body>
+</html>
